@@ -1,5 +1,7 @@
 # Ansible role `ROLENAME`
 
+> **Notice:** I'm archiving this repo as the contents are deprecated and I'm no longer active in developing Ansible roles.
+
 An Ansible role for PURPOSE. Specifically, the responsibilities of this role are to:
 
 -
